@@ -9,7 +9,7 @@ const app = express();
 
 // CORS setup (apne frontend ka URL yahan daalna)
 app.use(cors({
-  origin: ["https://genai-kappa.vercel.app/chatbot"], 
+  origin: ["https://genai-kappa.vercel.app"], 
 }));
 
 app.use(express.json());
